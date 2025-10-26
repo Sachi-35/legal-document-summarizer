@@ -31,7 +31,7 @@ If you downloaded a ZIP file:
 2. Add the following content:
 
 \`\`\`
-GOOGLE_API_KEY=AIzaSyCaWb79NB3vfJ2Aeg8zP6bd6gCPhVJA51Q
+ANTHROPIC_API_KEY= your_api_key
 \`\`\`
 
 3. Replace `sk-ant-your-actual-key-here` with your actual Anthropic API key from Step 2
